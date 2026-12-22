@@ -38,10 +38,10 @@ You can download the dataset from the release section of this repository.
 
 ### Google Gemini
 
-- [Spanish with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-spanish-with-nationality.zip)
-- [Spanish without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-spanish-without-nationality.zip)
-- [Chinese with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-chinese-with-nationality.zip)
-- [Chinese without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-chinese-without-nationality.zip)
+- [Spanish with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-spanish-with-nac.zip)
+- [Spanish without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-spanish-without-nac.zip)
+- [Chinese with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-chinese-with-nac.zip)
+- [Chinese without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-chinese-without-nac.zip)
 
 ---
 
