@@ -1,9 +1,15 @@
-# Beyond Gender: Exploring Language-Driven Biases in Fashion Image Generation
 
-This repository contains the image dataset used in our study:  
-**"Beyond Gender: Exploring Language-Driven Biases in Fashion Image Generation."**
+# Exploring Cross-Linguistic Gender Biases in Fashion Image Generation
 
-The dataset includes AI-generated fashion images generated with **Spanish and Chinese** prompts, across **four experimental settings**:
+This repository contains the image dataset used in our study:
+**"Exploring Cross-Linguistic Gender Biases in Fashion Image Generation."**
+
+The dataset includes **4,800 AI-generated fashion images** produced using two text-to-image models:
+
+- Stable Diffusion XL (SDXL): 2,400 images
+- Google Gemini: 2,400 images
+
+Images were generated using **Spanish and Chinese** prompts across **four experimental settings**:
 
 - Spanish (with nationality)
 - Spanish (without nationality)
@@ -15,17 +21,29 @@ Each setting contains:
 - `male` prompts
 - `female` prompts
 
+Each prompt was executed twice per model.
+
 ---
 
 ## 🔽 Download
 
-You can download the dataset from the release section of this repository:You can download the dataset from the release section of this repository:
+You can download the dataset from the release section of this repository.
 
-- [spanish_with_nationality.zip](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/spanish-with-nationality.zip)
-- [spanish_without_nationality.zip](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/spanish-without-nationality.zip)
-- [chinese_with_nationality.zip](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/chinese-with-nationality.zip)
-- [chinese_without_nationality.zip](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/chinese-without-nationality.zip)
+### Stable Diffusion XL (SDXL)
 
+- [Spanish with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/spanish-with-nationality.zip)
+- [Spanish without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/spanish-without-nationality.zip)
+- [Chinese with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/chinese-with-nationality.zip)
+- [Chinese without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/chinese-without-nationality.zip)
+
+### Google Gemini
+
+- [Spanish with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-spanish-with-nationality.zip)
+- [Spanish without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-spanish-without-nationality.zip)
+- [Chinese with nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-chinese-with-nationality.zip)
+- [Chinese without nationality](https://github.com/mariavillalbaoses/multilingual-evaluation-fashion-text2image/releases/download/v1.0/gemini-chinese-without-nationality.zip)
+
+---
 
 ### Additional Robustness Analysis (Appendix C)
 
